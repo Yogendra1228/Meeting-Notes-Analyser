@@ -1,0 +1,31 @@
+{
+    "summary": "Sprint planning update: Yogendra completed the AI module. Rohan is assigned to deploy the Azure Function by Friday. Testing is scheduled to begin Monday. Deployment is currently blocked by an Azure quota issue.",
+    "action_items": [
+        {
+            "task": "Deploy the Azure Function",
+            "owner": "Rohan",
+            "deadline": "Friday"
+        },
+        {
+            "task": "Begin testing",
+            "owner": "",
+            "deadline": "Monday"
+        },
+        {
+            "task": "Resolve Azure quota issue blocking deployment",
+            "owner": "",
+            "deadline": ""
+        }
+    ],
+    "risks": [
+        "Deployment timeline may slip due to the Azure quota issue.",
+        "Testing may be delayed if deployment is not completed before Monday."
+    ],
+    "blockers": [
+        "Azure quota is blocking deployment."
+    ],
+    "dependencies": [
+        "Testing depends on successful deployment of the Azure Function.",
+        "Deployment depends on resolving the Azure quota issue."
+    ]
+}

@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+local.settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Azure Functions
+.azure/
+.funcignore
+.python_packages/
+azure-pipelines.yml
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
